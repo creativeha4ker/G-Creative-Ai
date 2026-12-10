@@ -10,7 +10,10 @@
       "versionCode": 1
     },
     "extra": {
-      "appUrl": "https://g-creative-ai-zts90x.v2.appdeploy.ai/"
+      "appUrl": "https://g-creative-ai-zts90x.v2.appdeploy.ai/",
+      "eas": {
+        "projectId": "6cec7fa9-4321-4459-87ca-299b128e44fc"
+      }
     }
   }
 }
