@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "G-Creative AI Studio",
+    "slug": "g-creative-ai-studio",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.gcreative.aistudio",
+      "versionCode": 1,
+      "permissions": [
+        "INTERNET"
+      ]
+    }
+  }
+}
