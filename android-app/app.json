@@ -5,20 +5,10 @@
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
-    "icon": "./assets/icon.png",
-    "splash": {
-      "backgroundColor": "#101310"
-    },
     "android": {
       "package": "com.gcreative.ai",
-      "versionCode": 1,
-      "adaptiveIcon": {
-        "backgroundColor": "#101310"
-      }
+      "versionCode": 1
     },
-    "plugins": [
-      "react-native-webview"
-    ],
     "extra": {
       "appUrl": "https://g-creative-ai-zts90x.v2.appdeploy.ai/"
     }
