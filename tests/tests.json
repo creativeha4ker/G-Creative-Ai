@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Generate a creative result",
+    "sanity": true,
+    "viewport": "desktop",
+    "covers": [
+      "AI generation",
+      "tool selection",
+      "result rendering",
+      "backend error handling"
+    ],
+    "description": "A creator selects a tool, submits a prompt, and sees a generated result or actionable error.",
+    "steps": [
+      "Open the AI Writer tool",
+      "Enter a detailed writing request",
+      "Generate the result"
+    ],
+    "expected": "A generated text result appears in the result panel, or a visible error is shown if generation is unavailable."
+  },
+  {
+    "name": "Save and retrieve personal creations",
+    "viewport": "desktop",
+    "covers": [
+      "authentication",
+      "database create/read",
+      "user-scoped private data",
+      "persistence after reload"
+    ],
+    "description": "A signed-in user saves an AI result and retrieves it from their personal library.",
+    "steps": [
+      "Sign in as the test user",
+      "Generate a creative result",
+      "Open My Creations",
+      "Refresh the page"
+    ],
+    "expected": "The generated item appears in the signed-in user's library after refresh and is not presented as another user's data."
+  },
+  {
+    "name": "Delete a saved creation and reject unauthorized access",
+    "viewport": "mobile",
+    "covers": [
+      "database delete",
+      "ownership authorization",
+      "mobile navigation",
+      "negative permission guardrail"
+    ],
+    "description": "A signed-in user can delete an owned creation while the backend refuses deletion of another user's record.",
+    "steps": [
+      "Sign in as Actor A",
+      "Save a creation",
+      "Delete the saved creation from My Creations",
+      "Attempt to request a different user's creation ID through the delete endpoint"
+    ],
+    "expected": "The owned creation disappears and remains absent; the other user's record is not deleted and returns a not-found response."
+  }
+]
